@@ -1,0 +1,1 @@
+{"name": "الأعظم", "short_name": "الأعظم", "lang": "ar", "dir": "rtl", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#10191C", "theme_color": "#0C6973", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
